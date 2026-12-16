@@ -196,6 +196,27 @@
   .info-card h3{margin:0 0 6px;font-size:15.5px;font-weight:800}
   .info-card p{margin:0;font-size:13px;color:var(--ink-2)}
 
+  /* Shipping & fee guide */
+  .ship-guide{margin-top:34px;background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:24px 18px;box-shadow:var(--shadow-sm)}
+  @media(min-width:780px){.ship-guide{padding:30px 28px}}
+  .ship-guide h3{font-family:var(--font-display);font-weight:600;font-size:clamp(1.4rem,3.4vw,1.85rem);line-height:1.15;margin:0 0 8px;letter-spacing:-.01em}
+  .ship-guide-lead{margin:0 0 20px;font-size:13.5px;color:var(--ink-2);max-width:660px}
+  .ship-table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:0 -4px 6px;padding:0 4px}
+  .ship-table{width:100%;border-collapse:collapse;font-size:13px;min-width:420px}
+  .ship-table thead th{text-align:left;font-size:10.5px;font-weight:800;letter-spacing:.09em;text-transform:uppercase;color:var(--muted);padding:0 10px 9px;border-bottom:1px solid var(--line);vertical-align:bottom;white-space:nowrap}
+  .ship-table thead th span{display:block;text-transform:none;letter-spacing:0;font-weight:600;font-size:10.5px;color:var(--muted);margin-top:2px}
+  .ship-table tbody th{text-align:left;font-weight:800;font-size:13px;padding:11px 10px;border-bottom:1px solid var(--line-soft);vertical-align:top}
+  .ship-table tbody th span{display:block;font-weight:500;font-size:11px;color:var(--muted);margin-top:2px;line-height:1.35}
+  .ship-table tbody td{padding:11px 10px;border-bottom:1px solid var(--line-soft);white-space:nowrap;vertical-align:top;font-weight:700}
+  .ship-table tbody td em{display:block;font-style:normal;font-weight:600;font-size:11.5px;color:var(--muted);margin-top:2px}
+  .ship-table tbody tr:last-child th,.ship-table tbody tr:last-child td{border-bottom:0}
+  .ship-fees{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:9px}
+  @media(min-width:780px){.ship-fees{grid-template-columns:repeat(2,1fr);gap:10px 24px}}
+  .ship-fees li{position:relative;padding-left:18px;font-size:12.5px;color:var(--ink-2);line-height:1.5}
+  .ship-fees li::before{content:"";position:absolute;left:0;top:6px;width:7px;height:7px;border-radius:50%;background:var(--accent)}
+  .ship-fees strong{color:var(--ink);font-weight:800}
+  .ship-fine{margin:16px 0 0;padding-top:14px;border-top:1px solid var(--line-soft);font-size:11.5px;color:var(--muted);line-height:1.55}
+
   /* FAQ */
   .faq{max-width:760px;margin:0 auto;display:flex;flex-direction:column;gap:10px}
   .faq details{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:0 18px}
@@ -649,7 +670,68 @@
           <p>Any customs duties or import taxes charged on arrival are the buyer’s responsibility.</p>
         </article>
       </div>
-      <p class="section-note center">Item prices on this page are in USD and include Korea handling &amp; packing. International shipping is quoted by country before you pay.</p>
+      <div class="ship-guide" id="shipping-guide">
+        <p class="eyebrow" style="margin-bottom:10px">Estimated shipping</p>
+        <h3>K-Packet shipping &amp; fee guide</h3>
+        <p class="ship-guide-lead">Korea Post published K-Packet rates, so you can see roughly what shipping adds before you order. KRW is the postage Korea Post charges; the dollar figure is an approximation at ₩1,350 = $1.</p>
+        <div class="ship-table-wrap">
+          <table class="ship-table">
+            <caption class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Estimated K-Packet shipping by destination and parcel weight</caption>
+            <thead>
+              <tr>
+                <th scope="col">Destination</th>
+                <th scope="col">500 g <span>1–2 items (serum, cushion)</span></th>
+                <th scope="col">1 kg <span>3–4 items</span></th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Japan</th>
+                <td>₩9,340 <em>≈ $7</em></td>
+                <td>₩14,090 <em>≈ $10</em></td>
+              </tr>
+              <tr>
+                <th scope="row">Taiwan · Hong Kong</th>
+                <td>₩8,540–8,880 <em>≈ $6–7</em></td>
+                <td>₩12,890–13,410 <em>≈ $10</em></td>
+              </tr>
+              <tr>
+                <th scope="row">Southeast Asia<span>Singapore · Thailand · Malaysia · Indonesia · Philippines · Vietnam</span></th>
+                <td>₩8,140–9,540 <em>≈ $6–7</em></td>
+                <td>₩11,950–15,070 <em>≈ $9–11</em></td>
+              </tr>
+              <tr>
+                <th scope="row">United States</th>
+                <td>₩15,280 <em>≈ $11</em></td>
+                <td>₩23,430 <em>≈ $17</em></td>
+              </tr>
+              <tr>
+                <th scope="row">Canada</th>
+                <td>₩12,310 <em>≈ $9</em></td>
+                <td>₩18,890 <em>≈ $14</em></td>
+              </tr>
+              <tr>
+                <th scope="row">United Kingdom · Germany · France · Spain</th>
+                <td>₩11,470–12,220 <em>≈ $9</em></td>
+                <td>₩17,590–18,750 <em>≈ $13–14</em></td>
+              </tr>
+              <tr>
+                <th scope="row">Australia · New Zealand</th>
+                <td>₩10,120–10,360 <em>≈ $8</em></td>
+                <td>₩15,520–15,890 <em>≈ $12</em></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <ul class="ship-fees">
+          <li><strong>Proxy fee 15%</strong> on custom requests, minimum ₩5,000 (≈ $4). Items listed on this page already include Korea handling &amp; packing.</li>
+          <li><strong>Packing ₩2,000</strong> (≈ $1.50) per parcel on custom requests.</li>
+          <li><strong>100% upfront</strong> — PayPal Goods &amp; Services (+4.4%) or Wise, invoiced within 24 hours.</li>
+          <li><strong>Customs &amp; import tax</strong> on arrival are the buyer’s responsibility.</li>
+        </ul>
+        <p class="ship-fine">Based on Korea Post’s K-Packet rate table (effective 1 July 2026). Weight is the greater of actual and volumetric weight after packing, Korea Post may add a small transport surcharge, and the exact postage for your parcel is the shipping line on your invoice — the table is an estimate, not a quote. Parcels over 2 kg ship by EMS.</p>
+      </div>
+      <p class="section-note center" style="margin-top:22px">Item prices on this page are in USD and include Korea handling &amp; packing. International shipping is quoted by country before you pay.</p>
     </div>
   </section>
 
