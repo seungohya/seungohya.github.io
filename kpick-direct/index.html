@@ -1,0 +1,1435 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>K-Pick Direct — Korean Beauty &amp; Finds, Shipped Worldwide from Seoul</title>
+<meta name="description" content="K-Pick Direct is a Seoul personal shopper. We buy Korean beauty picks and hard-to-find Korean items for you and ship worldwide with K-Packet or EMS. Pay with PayPal Goods &amp; Services or Wise.">
+<meta name="theme-color" content="#12264a">
+<meta property="og:title" content="K-Pick Direct — Korean Beauty &amp; Finds, Shipped from Seoul">
+<meta property="og:description" content="This week's Korean beauty picks in USD, shipped worldwide from Seoul. PayPal Goods &amp; Services or Wise. Custom Korea requests welcome.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="assets/muzigae-objet-liquid-tint.jpg">
+<link rel="icon" type="image/png" href="assets/logo.png">
+<style>
+  :root{
+    --bg:#f8f4ec;
+    --bg-2:#f1ebe0;
+    --surface:#ffffff;
+    --ink:#12264a;
+    --ink-2:#36456b;
+    --muted:#64708a;
+    --accent:#e33b2e;
+    --accent-dark:#c42b20;
+    --accent-soft:#fde8e5;
+    --line:rgba(18,38,74,.13);
+    --line-soft:rgba(18,38,74,.08);
+    --radius:22px;
+    --shadow:0 18px 40px -22px rgba(18,38,74,.35);
+    --shadow-sm:0 10px 26px -16px rgba(18,38,74,.28);
+    --font-sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue","Noto Sans",Arial,sans-serif;
+    --font-display:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+  body{margin:0;font-family:var(--font-sans);color:var(--ink);background:var(--bg);line-height:1.55;font-size:16px;-webkit-font-smoothing:antialiased}
+  body.has-order{padding-bottom:88px}
+  body.drawer-open{overflow:hidden}
+  img{max-width:100%;display:block}
+  a{color:inherit;text-decoration:none}
+  button{font:inherit;cursor:pointer;color:inherit}
+  svg{display:block}
+  [hidden]{display:none !important}
+  .container{width:100%;max-width:1120px;margin:0 auto;padding:0 20px}
+  @media(min-width:900px){.container{padding:0 36px}}
+  .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+
+  /* Top strip */
+  .top-strip{background:var(--ink);color:#fff;text-align:center;font-size:11px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;padding:8px 14px;line-height:1.4}
+  .top-strip span{color:#ffb4ab;margin:0 4px}
+
+  /* Header */
+  .site-header{position:sticky;top:0;z-index:60;background:rgba(248,244,236,.88);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line-soft)}
+  .header-inner{display:flex;align-items:center;justify-content:space-between;gap:14px;height:62px}
+  .brand{display:flex;align-items:center;gap:10px;flex-shrink:0}
+  .brand img{width:38px;height:38px;border-radius:11px;border:1px solid var(--line);background:#fff}
+  .brand-text{display:flex;flex-direction:column;line-height:1.12}
+  .brand-text strong{font-size:16.5px;letter-spacing:-.01em}
+  .brand-text small{font-size:8.5px;letter-spacing:.15em;text-transform:uppercase;color:var(--muted);font-weight:700;margin-top:3px}
+  .main-nav{display:none;gap:26px;font-size:14px;font-weight:600;color:var(--ink-2)}
+  .main-nav a{padding:8px 0;border-bottom:2px solid transparent;transition:color .15s,border-color .15s}
+  .main-nav a:hover{color:var(--ink);border-color:var(--accent)}
+  @media(min-width:960px){.main-nav{display:flex}}
+  .order-btn{display:inline-flex;align-items:center;gap:7px;height:40px;padding:0 13px 0 14px;border-radius:999px;border:1px solid var(--ink);background:var(--ink);color:#fff;font-weight:700;font-size:13.5px;letter-spacing:.01em;transition:transform .15s ease,background .15s ease;flex-shrink:0}
+  .order-btn:hover{background:#1c3666}
+  .order-btn:active{transform:scale(.97)}
+  .order-btn svg{width:16px;height:16px}
+  .count-pill{display:inline-flex;align-items:center;justify-content:center;min-width:20px;height:20px;padding:0 6px;border-radius:999px;background:var(--accent);color:#fff;font-size:11.5px;font-weight:800}
+  @media(max-width:420px){.brand-text small{display:none}.order-btn{padding:0 10px 0 12px;font-size:13px}}
+
+  /* Hero */
+  .hero{position:relative;display:grid;gap:28px;padding-top:26px;padding-bottom:46px;scroll-margin-top:70px}
+  @media(min-width:980px){.hero{grid-template-columns:1.02fr .98fr;gap:54px;align-items:center;padding-top:60px;padding-bottom:78px}}
+  .hero::before{content:"";position:absolute;z-index:-1;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle at center,rgba(244,180,174,.5),rgba(244,180,174,0) 68%);top:-200px;right:-170px;pointer-events:none}
+  .eyebrow{display:inline-flex;align-items:center;gap:8px;margin:0 0 14px;font-size:11.5px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+  .eyebrow .dot{width:7px;height:7px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px rgba(227,59,46,.15);flex-shrink:0}
+  .hero h1{font-family:var(--font-display);font-weight:600;font-size:clamp(2.3rem,7.6vw,4.05rem);line-height:1.04;letter-spacing:-.022em;margin:0 0 18px}
+  .hero h1 em{font-style:italic;color:var(--accent)}
+  .lede{font-size:clamp(1rem,2.6vw,1.12rem);color:var(--ink-2);max-width:530px;margin:0 0 26px}
+  .hero-cta{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:24px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:999px;border:1.5px solid transparent;font-weight:700;font-size:14.5px;padding:0 20px;height:46px;transition:transform .12s ease,background .15s ease,box-shadow .15s ease,border-color .15s ease;white-space:nowrap;line-height:1.2}
+  .btn:active{transform:scale(.98)}
+  .btn-primary{background:var(--ink);color:#fff;box-shadow:0 10px 24px -14px rgba(18,38,74,.7)}
+  .btn-primary:hover{background:#1b3564}
+  .btn-ghost{background:transparent;border-color:var(--ink);color:var(--ink)}
+  .btn-ghost:hover{background:rgba(18,38,74,.05)}
+  .btn-block{width:100%}
+  .btn-lg{height:52px;font-size:15.5px}
+  .btn[disabled]{opacity:.5;cursor:not-allowed}
+  .trust{display:flex;flex-wrap:wrap;gap:8px;padding:0;margin:0;list-style:none}
+  .trust li{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:600;color:var(--ink-2);background:#fff;border:1px solid var(--line);padding:7px 11px;border-radius:999px}
+  .trust svg{width:14px;height:14px;color:var(--accent);flex-shrink:0}
+
+  /* Featured hero product */
+  .feature-card{position:relative;background:var(--surface);border:1px solid var(--line);border-radius:28px;box-shadow:var(--shadow);overflow:hidden}
+  .feature-ribbon{position:absolute;top:16px;left:16px;z-index:2;display:inline-flex;align-items:center;gap:6px;background:var(--accent);color:#fff;font-size:10.5px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;padding:7px 12px;border-radius:999px;box-shadow:0 8px 18px -10px rgba(227,59,46,.8)}
+  .feature-media{background:radial-gradient(120% 120% at 20% 15%,#fdeae7 0%,#f4d5d1 48%,#eec4bf 100%);padding:22px 22px 14px;display:flex;align-items:center;justify-content:center}
+  .feature-media img{mix-blend-mode:multiply;width:100%;max-width:330px;aspect-ratio:1/1;object-fit:contain}
+  .feature-info{padding:18px 22px 24px}
+  @media(min-width:640px){.feature-info{padding:22px 28px 28px}}
+  .brand-label{margin:0 0 4px;font-size:10.5px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+  .feature-info h2{font-family:var(--font-display);font-size:1.72rem;line-height:1.12;margin:0 0 8px;letter-spacing:-.012em;font-weight:600}
+  .feature-desc{margin:0 0 14px;color:var(--ink-2);font-size:14px}
+  .price-line{display:flex;align-items:baseline;flex-wrap:wrap;gap:10px;margin:0 0 14px}
+  .price{font-family:var(--font-display);font-size:2.1rem;font-weight:700;letter-spacing:-.02em;line-height:1}
+  .overseas{font-size:12.5px;font-weight:600;color:var(--muted)}
+  .overseas s{text-decoration-thickness:1.5px}
+  .bulk-badge{display:inline-flex;align-items:center;font-size:11.5px;font-weight:800;color:var(--accent);background:var(--accent-soft);padding:5px 9px;border-radius:999px;white-space:nowrap}
+
+  /* Fields */
+  .field{display:flex;flex-direction:column;gap:6px;margin-bottom:14px}
+  .field-label{font-size:12.5px;font-weight:700;color:var(--ink-2);letter-spacing:.01em}
+  .field-label em{font-style:normal;font-weight:600;color:var(--muted);font-size:11px;margin-left:4px}
+  .field input[type=text],.field input[type=email],.field textarea{width:100%;border:1.5px solid var(--line);border-radius:12px;background:#fff;padding:12px 13px;font:inherit;font-size:15px;color:var(--ink);outline:none;transition:border-color .15s,box-shadow .15s}
+  .field input:focus,.field textarea:focus{border-color:var(--ink);box-shadow:0 0 0 3px rgba(18,38,74,.09)}
+  .field input::placeholder,.field textarea::placeholder{color:#98a1b3}
+  .field textarea{resize:vertical;min-height:84px}
+  .field textarea.invalid{border-color:var(--accent);box-shadow:0 0 0 3px rgba(227,59,46,.16)}
+  .field-compact{margin-bottom:12px}
+
+  /* Add row & stepper */
+  .add-row{display:flex;gap:9px;align-items:center;margin-top:auto}
+  .stepper{display:inline-flex;align-items:center;border:1.5px solid var(--line);border-radius:999px;background:#fff;height:46px;flex-shrink:0}
+  .stepper-btn{width:36px;height:100%;border:0;background:transparent;font-size:18px;font-weight:600;color:var(--ink);display:flex;align-items:center;justify-content:center;border-radius:999px}
+  .stepper-btn[disabled]{opacity:.3;cursor:not-allowed}
+  .stepper-val{min-width:20px;text-align:center;font-weight:800;font-size:14.5px}
+  .btn-add{flex:1;min-width:0;padding:0 10px;font-size:14px}
+
+  /* Sections */
+  .section{padding:52px 0;scroll-margin-top:68px}
+  @media(min-width:900px){.section{padding:82px 0}}
+  .section-alt{background:var(--bg-2);border-top:1px solid var(--line-soft);border-bottom:1px solid var(--line-soft)}
+  .section-head{display:flex;flex-direction:column;gap:10px;margin-bottom:24px}
+  @media(min-width:780px){.section-head{flex-direction:row;justify-content:space-between;align-items:flex-end;gap:36px}}
+  .section-head.center{text-align:center;align-items:center;justify-content:center}
+  .section-head .eyebrow{margin:0}
+  .section-head h2{font-family:var(--font-display);font-weight:600;font-size:clamp(1.95rem,5vw,2.7rem);line-height:1.08;letter-spacing:-.015em;margin:0}
+  .section-note{font-size:13px;color:var(--muted);max-width:430px;margin:0}
+  .section-note.center{max-width:640px;margin:24px auto 0;text-align:center}
+  .fineprint{font-size:11.5px;line-height:1.5;color:var(--muted);margin:10px 0 0}
+
+  /* Product grid */
+  .product-grid{display:grid;gap:18px;grid-template-columns:1fr}
+  @media(min-width:640px){.product-grid{grid-template-columns:repeat(2,1fr);gap:22px}}
+  @media(min-width:1024px){.product-grid{grid-template-columns:repeat(4,1fr);gap:18px}}
+  .product-card{display:flex;flex-direction:column;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow-sm);overflow:hidden;transition:transform .2s ease,box-shadow .2s ease}
+  @media(min-width:640px){.product-card:hover{transform:translateY(-3px);box-shadow:0 24px 42px -24px rgba(18,38,74,.42)}}
+  .product-media{position:relative;display:flex;align-items:center;justify-content:center;padding:14px;aspect-ratio:1/1;overflow:hidden}
+  .product-media img{mix-blend-mode:multiply;width:100%;height:100%;object-fit:contain}
+  .media-tag{position:absolute;top:12px;left:12px;z-index:2;font-size:10px;font-weight:800;letter-spacing:.07em;text-transform:uppercase;background:rgba(255,255,255,.82);backdrop-filter:blur(6px);border:1px solid var(--line-soft);border-radius:999px;padding:5px 9px;color:var(--ink-2)}
+  .media-blush{background:radial-gradient(110% 110% at 20% 15%,#fceae7,#f1d4d4)}
+  .media-ice{background:radial-gradient(110% 110% at 20% 15%,#eaf6ff,#cfe6f9)}
+  .media-sand{background:radial-gradient(110% 110% at 20% 15%,#fbf4e6,#efe1c8)}
+  .media-mint{background:radial-gradient(110% 110% at 20% 15%,#e8f5ef,#cfe8df)}
+  .media-rose{background:radial-gradient(110% 110% at 20% 15%,#fff0f4,#f8d5df)}
+  .product-body{display:flex;flex-direction:column;flex:1;padding:15px 15px 17px}
+  .product-name{margin:0 0 6px;font-size:16px;font-weight:800;line-height:1.28;letter-spacing:-.01em}
+  .product-desc{margin:0 0 12px;font-size:12.8px;line-height:1.5;color:var(--ink-2)}
+  .product-body .price{font-size:1.75rem}
+  .product-body .overseas{font-size:11.5px}
+  .fixed-option{display:flex;justify-content:space-between;align-items:center;font-size:12.5px;margin:0 0 12px;padding:9px 12px;background:var(--bg);border-radius:10px;border:1px solid var(--line-soft)}
+  .fixed-option span{color:var(--muted);font-weight:600}
+  .fixed-option strong{font-weight:800}
+
+  /* Custom request */
+  .custom-card{margin-top:26px;display:grid;gap:22px;background:linear-gradient(135deg,#12264a 0%,#1c3a70 58%,#28508c 100%);color:#fff;border-radius:28px;padding:26px 22px;box-shadow:var(--shadow);scroll-margin-top:70px}
+  @media(min-width:900px){.custom-card{grid-template-columns:1.12fr .88fr;gap:44px;padding:40px 44px;align-items:center}}
+  .custom-card .eyebrow{color:#ffb4ab;margin-bottom:12px}
+  .custom-card h3{font-family:var(--font-display);font-size:clamp(1.65rem,4.6vw,2.3rem);line-height:1.13;margin:0 0 12px;font-weight:600;letter-spacing:-.012em}
+  .custom-lede{margin:0 0 16px;font-size:14px;color:rgba(255,255,255,.78)}
+  .chips{display:flex;flex-wrap:wrap;gap:8px}
+  .chip{font-size:11.5px;font-weight:600;padding:7px 11px;border-radius:999px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);color:#fff}
+  .custom-form{background:rgba(255,255,255,.075);border:1px solid rgba(255,255,255,.16);border-radius:20px;padding:18px 16px}
+  .custom-form .field-label{color:rgba(255,255,255,.85)}
+  .custom-form textarea{background:rgba(255,255,255,.97);border-color:transparent;min-height:92px}
+  .custom-form .btn-primary{background:#fff;color:var(--ink);box-shadow:none}
+  .custom-form .btn-primary:hover{background:#eef1f7}
+  .custom-form .fineprint{color:rgba(255,255,255,.62);margin:10px 0 0}
+
+  /* Steps */
+  .steps{list-style:none;padding:0;margin:0;display:grid;gap:14px}
+  @media(min-width:640px){.steps{grid-template-columns:repeat(2,1fr);gap:18px}}
+  @media(min-width:980px){.steps{grid-template-columns:repeat(4,1fr);gap:18px}}
+  .steps li{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px 18px}
+  .step-num{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:50%;background:var(--ink);color:#fff;font-size:11.5px;font-weight:800;letter-spacing:.02em;margin-bottom:12px}
+  .steps li:nth-child(3) .step-num{background:var(--accent)}
+  .steps li h3{margin:0 0 6px;font-size:15.5px;font-weight:800}
+  .steps li p{margin:0;font-size:13px;color:var(--ink-2)}
+
+  /* Info cards */
+  .info-grid{display:grid;gap:14px;grid-template-columns:1fr}
+  @media(min-width:640px){.info-grid{grid-template-columns:repeat(2,1fr)}}
+  @media(min-width:980px){.info-grid{grid-template-columns:repeat(3,1fr);gap:18px}}
+  .info-card{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:20px 18px}
+  .info-icon{width:38px;height:38px;border-radius:12px;display:flex;align-items:center;justify-content:center;background:var(--accent-soft);color:var(--accent);margin-bottom:12px}
+  .info-icon svg{width:20px;height:20px}
+  .info-card h3{margin:0 0 6px;font-size:15.5px;font-weight:800}
+  .info-card p{margin:0;font-size:13px;color:var(--ink-2)}
+
+  /* FAQ */
+  .faq{max-width:760px;margin:0 auto;display:flex;flex-direction:column;gap:10px}
+  .faq details{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:0 18px}
+  .faq summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:14px;padding:16px 0;font-weight:700;font-size:15px}
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::after{content:"+";font-size:21px;font-weight:400;color:var(--accent);line-height:1}
+  .faq details[open] summary::after{content:"−"}
+  .faq details p{margin:0 0 16px;font-size:13.5px;color:var(--ink-2)}
+
+  /* Footer */
+  .site-footer{background:var(--ink);color:#fff;padding:34px 0 40px}
+  .footer-inner{display:flex;flex-direction:column;gap:22px}
+  @media(min-width:760px){.footer-inner{flex-direction:row;justify-content:space-between;align-items:flex-start;gap:40px}}
+  .footer-brand{display:flex;gap:12px;align-items:center}
+  .footer-brand img{width:46px;height:46px;border-radius:12px;background:#fff;flex-shrink:0}
+  .footer-brand strong{font-size:17px;display:block}
+  .footer-brand p{margin:2px 0 0;font-size:12.5px;color:rgba(255,255,255,.65);max-width:320px}
+  .footer-meta p{margin:0 0 8px;font-size:12.5px;color:rgba(255,255,255,.75)}
+  .footer-meta a{color:#fff;text-decoration:underline;text-underline-offset:3px}
+  .footer-meta .copyright{color:rgba(255,255,255,.45);font-size:11.5px;margin-top:14px;max-width:420px}
+
+  /* Order bar */
+  .order-bar-wrap{position:fixed;left:0;right:0;bottom:0;z-index:70;padding:12px 16px calc(12px + env(safe-area-inset-bottom));display:flex;justify-content:center;pointer-events:none}
+  @media(min-width:700px){.order-bar-wrap{padding-bottom:22px}}
+  .order-bar{pointer-events:auto;width:100%;max-width:540px;display:flex;align-items:center;justify-content:space-between;gap:12px;border:0;border-radius:999px;background:var(--ink);color:#fff;padding:9px 9px 9px 20px;box-shadow:0 18px 40px -12px rgba(18,38,74,.65);font-weight:700;font-size:14px;transition:transform .15s ease;text-align:left}
+  .order-bar:hover{transform:translateY(-2px)}
+  .order-bar-info{display:inline-flex;align-items:center;gap:9px;min-width:0}
+  .order-bar-info svg{width:18px;height:18px;flex-shrink:0}
+  .order-bar-text{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .order-bar-cta{display:inline-flex;align-items:center;gap:5px;background:var(--accent);padding:11px 15px;border-radius:999px;font-weight:800;font-size:13px;white-space:nowrap;flex-shrink:0}
+
+  /* Drawer */
+  .drawer-backdrop{position:fixed;inset:0;background:rgba(10,20,40,.5);backdrop-filter:blur(3px);-webkit-backdrop-filter:blur(3px);z-index:80}
+  .drawer{position:fixed;z-index:90;background:var(--bg);display:flex;flex-direction:column;box-shadow:-30px 0 60px -30px rgba(10,20,40,.55);transition:transform .32s cubic-bezier(.32,.72,.3,1),visibility .32s;visibility:hidden}
+  @media(min-width:641px){.drawer{top:0;right:0;bottom:0;width:min(460px,100vw);transform:translateX(105%)}}
+  @media(max-width:640px){.drawer{left:0;right:0;bottom:0;max-height:93dvh;border-radius:24px 24px 0 0;transform:translateY(105%);padding-bottom:env(safe-area-inset-bottom);box-shadow:0 -24px 60px -20px rgba(10,20,40,.5)}}
+  .drawer.open{transform:none;visibility:visible}
+  .drawer-head{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;padding:18px 20px 14px;border-bottom:1px solid var(--line-soft);flex-shrink:0}
+  .drawer-head .eyebrow{margin-bottom:5px;font-size:10.5px}
+  .drawer-head h2{margin:0;font-family:var(--font-display);font-size:1.7rem;font-weight:600;letter-spacing:-.01em;line-height:1.1}
+  .icon-btn{width:38px;height:38px;border-radius:50%;border:1px solid var(--line);background:var(--surface);display:flex;align-items:center;justify-content:center;color:var(--ink);flex-shrink:0}
+  .icon-btn:hover{background:var(--bg-2)}
+  .icon-btn svg{width:18px;height:18px}
+  .drawer-body{flex:1;overflow-y:auto;padding:18px 20px 26px;-webkit-overflow-scrolling:touch;overscroll-behavior:contain}
+
+  /* Cart */
+  .cart-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:12px}
+  .cart-item{display:flex;gap:12px;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:12px}
+  .cart-thumb{width:66px;height:66px;border-radius:12px;flex-shrink:0;display:flex;align-items:center;justify-content:center;overflow:hidden;border:1px solid var(--line-soft);background:#fff}
+  .cart-thumb img{width:100%;height:100%;object-fit:contain;mix-blend-mode:multiply;padding:4px}
+  .custom-thumb{font-size:24px;color:var(--accent)}
+  .cart-info{flex:1;min-width:0}
+  .cart-info .brand-label{font-size:9.5px;margin-bottom:2px}
+  .cart-name{margin:0;font-weight:800;font-size:14px;line-height:1.3}
+  .cart-option{margin:2px 0 0;font-size:12px;color:var(--muted);word-break:break-word;overflow-wrap:anywhere}
+  .cart-controls{display:flex;align-items:center;flex-wrap:wrap;gap:7px;margin-top:8px}
+  .cart-controls .stepper{height:32px}
+  .cart-controls .stepper-btn{width:29px;font-size:16px}
+  .cart-controls .stepper-val{min-width:16px;font-size:13px}
+  .cart-line-price{font-weight:800;font-size:14px;margin-left:auto}
+  .cart-quote{font-size:11.5px;font-weight:700;color:var(--accent);background:var(--accent-soft);padding:5px 9px;border-radius:999px}
+  .cart-bulk{margin:6px 0 0;font-size:11px;font-weight:700;color:var(--accent)}
+  .remove-btn{border:0;background:transparent;color:var(--muted);font-size:11.5px;font-weight:600;text-decoration:underline;padding:4px 2px}
+  .remove-btn:hover{color:var(--accent)}
+  .empty-state{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:44px 16px}
+  .empty-icon{width:64px;height:64px;border-radius:50%;background:var(--bg-2);display:flex;align-items:center;justify-content:center;margin-bottom:14px;color:var(--muted)}
+  .empty-icon svg{width:26px;height:26px}
+  .empty-state h3{margin:0 0 4px;font-size:17px}
+  .empty-state p{margin:0 0 16px;font-size:13.5px;color:var(--muted);max-width:260px}
+  .cart-total{display:flex;justify-content:space-between;align-items:baseline;margin:16px 2px 4px;font-size:14px;font-weight:700}
+  .cart-total strong{font-family:var(--font-display);font-size:1.7rem;letter-spacing:-.01em}
+
+  /* Details form */
+  .text-link{border:0;background:none;padding:0;font-size:13px;font-weight:700;color:var(--ink-2);text-decoration:underline;text-underline-offset:3px;margin-bottom:12px;display:inline-flex;align-items:center;gap:5px}
+  .text-link:hover{color:var(--accent)}
+  .mini-summary{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:14px 14px 12px;margin-bottom:18px}
+  .mini-title{font-size:10.5px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin:0 0 8px}
+  .mini-summary ul{list-style:none;margin:0 0 8px;padding:0;display:flex;flex-direction:column;gap:5px}
+  .mini-summary li{display:flex;justify-content:space-between;gap:10px;font-size:12.5px}
+  .mini-summary li span:first-child{color:var(--ink-2);min-width:0;overflow-wrap:anywhere}
+  .mini-summary li span:last-child{font-weight:700;white-space:nowrap}
+  .mini-total{display:flex;justify-content:space-between;gap:10px;border-top:1px solid var(--line-soft);padding-top:8px;margin:0;font-weight:800;font-size:13.5px}
+  .form-row{display:grid;grid-template-columns:1.35fr 1fr;gap:10px}
+  .fieldset{border:0;padding:0;margin:4px 0 16px}
+  .fieldset legend{padding:0;margin-bottom:8px}
+  .choice{display:flex;align-items:flex-start;gap:10px;background:var(--surface);border:1.5px solid var(--line);border-radius:14px;padding:11px 13px;margin-bottom:8px;cursor:pointer;transition:border-color .15s,box-shadow .15s}
+  .choice:has(input:checked){border-color:var(--ink);box-shadow:0 0 0 3px rgba(18,38,74,.07)}
+  .choice input{margin:3px 0 0;accent-color:var(--ink);width:16px;height:16px;flex-shrink:0}
+  .choice span{display:flex;flex-direction:column;gap:1px}
+  .choice strong{font-size:13.5px;font-weight:800}
+  .choice small{font-size:11.5px;color:var(--muted)}
+  .agree{display:flex;gap:10px;align-items:flex-start;font-size:12.5px;line-height:1.45;color:var(--ink-2);background:var(--accent-soft);border:1px solid rgba(227,59,46,.2);padding:12px 13px;border-radius:14px;margin:4px 0 10px;cursor:pointer}
+  .agree input{margin:2px 0 0;width:16px;height:16px;accent-color:var(--accent);flex-shrink:0}
+  .agree strong{color:var(--ink)}
+  .form-error{background:#fdeceb;border:1px solid rgba(227,59,46,.35);color:#8e241c;border-radius:14px;padding:12px 13px;font-size:12.5px;line-height:1.5;margin-top:12px}
+  .form-error .btn{margin-top:10px;background:var(--ink);color:#fff}
+  .fallback-link{margin:14px 0 0;text-align:center;font-size:12px}
+  .fallback-link a{color:var(--muted);text-decoration:underline;text-underline-offset:3px}
+  .fallback-link a:hover{color:var(--ink)}
+
+  /* Done step */
+  #stepDone{text-align:center;padding-top:12px}
+  .done-mark{width:64px;height:64px;border-radius:50%;background:#e1f2ea;color:#1d8a5c;display:flex;align-items:center;justify-content:center;margin:0 auto 14px}
+  .done-mark svg{width:30px;height:30px}
+  #stepDone h3{font-family:var(--font-display);font-size:1.8rem;margin:0 0 8px;font-weight:600}
+  .done-lead{font-size:14px;color:var(--ink-2);margin:0 0 16px}
+  .done-lead strong{color:var(--ink);overflow-wrap:anywhere}
+  .done-summary{text-align:left;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:14px 14px 12px;margin-bottom:14px}
+  .done-backup{margin:18px 0 14px;padding:14px;background:var(--bg-2);border-radius:16px}
+  .done-backup .btn{margin-top:10px;height:42px;font-size:13px}
+
+  /* Toast */
+  .toast{position:fixed;left:50%;top:14px;transform:translate(-50%,-150%);z-index:100;background:var(--ink);color:#fff;font-size:13px;font-weight:700;padding:11px 16px;border-radius:999px;box-shadow:var(--shadow);transition:transform .25s ease;pointer-events:none;max-width:calc(100vw - 32px);text-align:center}
+  .toast.show{transform:translate(-50%,0)}
+
+  @media(prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    *,*::before,*::after{transition:none !important;animation:none !important}
+  }
+</style>
+</head>
+<body>
+
+<div class="top-strip">Seoul <span>→</span> Worldwide · Invoices within 24 hours</div>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="#top" aria-label="K-Pick Direct — back to top">
+      <img src="assets/logo.png" alt="K-Pick Direct logo" width="38" height="38">
+      <span class="brand-text">
+        <strong>K-Pick Direct</strong>
+        <small>Seoul personal shopper</small>
+      </span>
+    </a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#picks">Shop</a>
+      <a href="#how">How it works</a>
+      <a href="#custom">Custom request</a>
+      <a href="#payments">Payment &amp; shipping</a>
+    </nav>
+    <button class="order-btn" id="openOrderBtn" type="button" aria-haspopup="dialog" aria-controls="drawer">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 7h12l1 13H5L6 7Z"/><path d="M9 7V5a3 3 0 0 1 6 0v2"/></svg>
+      <span>Order</span>
+      <span class="count-pill" id="headerCount" hidden>0</span>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+
+  <noscript>
+    <div class="container" style="padding-top:16px">
+      <p style="background:#fff;border:1px solid rgba(18,38,74,.13);border-radius:14px;padding:12px 14px;font-size:13px;margin:0">
+        The order builder needs JavaScript. You can still send an order request through our
+        <a href="https://docs.google.com/forms/d/e/1FAIpQLSfqnXTfxF_XgbTJG7s0_oKM3t2aJLwVPfqL4hC4gBLetCNXiA/viewform" target="_blank" rel="noopener" style="text-decoration:underline"><strong>Google Form</strong></a>.
+      </p>
+    </div>
+  </noscript>
+
+  <!-- HERO -->
+  <section class="hero container" aria-labelledby="heroTitle">
+    <div class="hero-copy">
+      <p class="eyebrow"><span class="dot" aria-hidden="true"></span> Shipping worldwide from Seoul</p>
+      <h1 id="heroTitle">Korean beauty finds, <em>picked &amp; shipped</em> from Seoul.</h1>
+      <p class="lede">We buy the Korean products you can’t get abroad — cult K-beauty drops, skincare and more — and ship them to your door with K-Packet or EMS. You pay Seoul prices in USD, not the overseas markup.</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="#picks">Shop this week’s picks</a>
+        <a class="btn btn-ghost" href="#custom">Request a custom item</a>
+      </div>
+      <ul class="trust">
+        <li>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 5 6v6c0 4.2 3 7.4 7 9 4-1.6 7-4.8 7-9V6l-7-3Z"/><path d="m9 12 2 2 4-4"/></svg>
+          PayPal Goods &amp; Services protection
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 10h18"/></svg>
+          Wise or PayPal
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg>
+          K-Packet &amp; EMS worldwide
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+          Invoice within 24 hours
+        </li>
+      </ul>
+    </div>
+
+    <!-- FEATURED PRODUCT -->
+    <aside class="feature-card" data-product="muzigae" aria-labelledby="featureName">
+      <div class="feature-ribbon">★ This week’s pick</div>
+      <div class="feature-media">
+        <img src="assets/muzigae-objet-liquid-tint.jpg" alt="MUZIGAE MANSION Objet Liquid Tint 6ml tubes in soft rose shades" width="640" height="640">
+      </div>
+      <div class="feature-info">
+        <p class="brand-label">MUZIGAE MANSION</p>
+        <h2 id="featureName">Objet Liquid Tint 6ml</h2>
+        <p class="feature-desc">A watery, soft-matte lip tint with rose flower water and 3 types of hyaluronic acid. Lightweight 6ml tube, 8 colors available.</p>
+        <div class="price-line">
+          <span class="price">$11</span>
+          <span class="overseas">Overseas <s>$18</s></span>
+        </div>
+        <label class="field field-compact">
+          <span class="field-label">Shade <em>8 colors · optional, we’ll confirm by email</em></span>
+          <input type="text" data-option placeholder="e.g. Sugar 034 — or tell us your favorite tone" autocomplete="off">
+        </label>
+        <div class="add-row">
+          <div class="stepper" role="group" aria-label="Quantity">
+            <button type="button" class="stepper-btn" data-step="-1" aria-label="Decrease quantity" disabled>−</button>
+            <span class="stepper-val" data-qty aria-live="polite">1</span>
+            <button type="button" class="stepper-btn" data-step="1" aria-label="Increase quantity">+</button>
+          </div>
+          <button type="button" class="btn btn-primary btn-add" data-add="muzigae">Add to order</button>
+        </div>
+      </div>
+    </aside>
+  </section>
+
+  <!-- THIS WEEK'S PICKS -->
+  <section class="section" id="picks" aria-labelledby="picksTitle">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Seoul shelf · This week</p>
+          <h2 id="picksTitle">This week’s picks</h2>
+        </div>
+        <p class="section-note">Prices are in USD and include Korea handling &amp; packing. International shipping is quoted by country in your invoice.</p>
+      </div>
+
+      <div class="product-grid">
+
+        <!-- ROUND LAB -->
+        <article class="product-card" data-product="roundlab">
+          <div class="product-media media-ice">
+            <span class="media-tag">Serum · 50ml</span>
+            <img src="assets/roundlab-birch-juice-drop-serum.png" alt="Round Lab Birch Juice Drop Serum 50ml bottle" width="800" height="800" loading="lazy">
+          </div>
+          <div class="product-body">
+            <p class="brand-label">ROUND LAB</p>
+            <h3 class="product-name">Birch Juice Drop Serum 50ml</h3>
+            <p class="product-desc">New 2026 drop serum with birch sap + nano hyaluronic acid for light, watery hydration and a stronger moisture barrier.</p>
+            <div class="price-line">
+              <span class="price">$12</span>
+              <span class="overseas">Overseas $21.70+</span>
+            </div>
+            <div class="add-row">
+              <div class="stepper" role="group" aria-label="Quantity">
+                <button type="button" class="stepper-btn" data-step="-1" aria-label="Decrease quantity" disabled>−</button>
+                <span class="stepper-val" data-qty aria-live="polite">1</span>
+                <button type="button" class="stepper-btn" data-step="1" aria-label="Increase quantity">+</button>
+              </div>
+              <button type="button" class="btn btn-primary btn-add" data-add="roundlab">Add to order</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- JUNG SAEM MOOL -->
+        <article class="product-card" data-product="jsm">
+          <div class="product-media media-sand">
+            <span class="media-tag">Cushion · 14g</span>
+            <img src="assets/jungsaemmool-skin-nuder-cushion.png" alt="JUNG SAEM MOOL Essential Skin Nuder Cushion in shade 19 Light" width="640" height="640" loading="lazy">
+          </div>
+          <div class="product-body">
+            <p class="brand-label">JUNG SAEM MOOL</p>
+            <h3 class="product-name">Essential Skin Nuder Cushion 14g</h3>
+            <p class="product-desc">Jung Saem Mool’s signature skin-like cushion for a natural, buildable glow. This pick is shade #19 Light.</p>
+            <div class="price-line">
+              <span class="price">$16</span>
+              <span class="overseas">Overseas $22–32</span>
+            </div>
+            <div class="fixed-option"><span>Shade</span><strong>#19 Light</strong></div>
+            <div class="add-row">
+              <div class="stepper" role="group" aria-label="Quantity">
+                <button type="button" class="stepper-btn" data-step="-1" aria-label="Decrease quantity" disabled>−</button>
+                <span class="stepper-val" data-qty aria-live="polite">1</span>
+                <button type="button" class="stepper-btn" data-step="1" aria-label="Increase quantity">+</button>
+              </div>
+              <button type="button" class="btn btn-primary btn-add" data-add="jsm">Add to order</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- MEDIPEEL -->
+        <article class="product-card" data-product="medipeel">
+          <div class="product-media media-mint">
+            <span class="media-tag">Serum · 50g</span>
+            <img src="assets/medipeel-phyto-cica-nol-b5-serum.jpg" alt="MEDIPEEL Phyto Cica-nol B5 Shot Serum 3000 50g bottle" width="1000" height="1120" loading="lazy">
+          </div>
+          <div class="product-body">
+            <p class="brand-label">MEDIPEEL</p>
+            <h3 class="product-name">Phyto Cica-nol B5 Shot Serum 3000 50g</h3>
+            <p class="product-desc">Cica + panthenol + succinic acid — a double-function shot serum for redness, rough texture and clogged pores.</p>
+            <div class="price-line">
+              <span class="price">$17</span>
+              <span class="overseas">Overseas $28.80</span>
+            </div>
+            <div class="add-row">
+              <div class="stepper" role="group" aria-label="Quantity">
+                <button type="button" class="stepper-btn" data-step="-1" aria-label="Decrease quantity" disabled>−</button>
+                <span class="stepper-val" data-qty aria-live="polite">1</span>
+                <button type="button" class="stepper-btn" data-step="1" aria-label="Increase quantity">+</button>
+              </div>
+              <button type="button" class="btn btn-primary btn-add" data-add="medipeel">Add to order</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- dasique -->
+        <article class="product-card" data-product="dasique">
+          <div class="product-media media-rose">
+            <span class="media-tag">Lip balm · 1.5g</span>
+            <img src="assets/dasique-melting-candy-balm.jpg" alt="dasique Melting Candy Balm sticks in ten candy shades" width="640" height="640" loading="lazy">
+          </div>
+          <div class="product-body">
+            <p class="brand-label">dasique</p>
+            <h3 class="product-name">Melting Candy Balm 1.5g</h3>
+            <p class="product-desc">Sheer, glossy melting balm in 10 candy shades. Add 2 or more and each one is $9.</p>
+            <div class="price-line">
+              <span class="price">$11</span>
+              <span class="overseas">Overseas $11.40–19</span>
+              <span class="bulk-badge">2+ → $9 each</span>
+            </div>
+            <label class="field field-compact">
+              <span class="field-label">Shade <em>10 colors · optional, we’ll confirm by email</em></span>
+              <input type="text" data-option placeholder="Tell us your shade — we’ll confirm the 10 colors" autocomplete="off">
+            </label>
+            <div class="add-row">
+              <div class="stepper" role="group" aria-label="Quantity">
+                <button type="button" class="stepper-btn" data-step="-1" aria-label="Decrease quantity" disabled>−</button>
+                <span class="stepper-val" data-qty aria-live="polite">1</span>
+                <button type="button" class="stepper-btn" data-step="1" aria-label="Increase quantity">+</button>
+              </div>
+              <button type="button" class="btn btn-primary btn-add" data-add="dasique">Add to order</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <!-- CUSTOM KOREA REQUEST -->
+      <div class="custom-card" id="custom">
+        <div class="custom-copy">
+          <p class="eyebrow">Custom Korea request</p>
+          <h3>Can’t find it here? Ask us to find it in Seoul.</h3>
+          <p class="custom-lede">If it’s sold in Korea, we can quote it and ship it to you — Olive Young exclusives, Musinsa labels, K-pop albums &amp; merch, pop-up store drops, convenience-store snacks and more.</p>
+          <div class="chips" aria-label="Ideas for custom requests">
+            <span class="chip">Olive Young exclusives</span>
+            <span class="chip">Musinsa labels</span>
+            <span class="chip">K-pop albums &amp; merch</span>
+            <span class="chip">Pop-up drops</span>
+            <span class="chip">Convenience-store snacks</span>
+          </div>
+        </div>
+        <div class="custom-form">
+          <label class="field" for="customText">
+            <span class="field-label">What should we find for you?</span>
+            <textarea id="customText" rows="3" placeholder="Item name, brand, shade / size, quantity, store or link (optional)"></textarea>
+          </label>
+          <button type="button" class="btn btn-primary btn-block" id="addCustomBtn">Add custom request</button>
+          <p class="fineprint">Custom requests are quoted before you pay: item price + 15% proxy fee (min ₩5,000) + shipping.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="section section-alt" id="how" aria-labelledby="howTitle">
+    <div class="container">
+      <div class="section-head center">
+        <div>
+          <p class="eyebrow" style="margin-bottom:12px">Simple &amp; transparent</p>
+          <h2 id="howTitle">How ordering works</h2>
+        </div>
+      </div>
+      <ol class="steps">
+        <li>
+          <span class="step-num" aria-hidden="true">01</span>
+          <h3>Pick your items</h3>
+          <p>Add this week’s picks to your order, or send a custom request for anything else Korean you’re looking for.</p>
+        </li>
+        <li>
+          <span class="step-num" aria-hidden="true">02</span>
+          <h3>We confirm your total</h3>
+          <p>We check stock and email your item subtotal plus shipping for your country — no surprises before you pay.</p>
+        </li>
+        <li>
+          <span class="step-num" aria-hidden="true">03</span>
+          <h3>Pay securely</h3>
+          <p>100% upfront by PayPal Goods &amp; Services invoice or Wise payment link — sent within 24 hours of your request.</p>
+        </li>
+        <li>
+          <span class="step-num" aria-hidden="true">04</span>
+          <h3>We buy &amp; ship</h3>
+          <p>We buy in Seoul, pack carefully and ship worldwide with K-Packet or EMS tracking, straight to your door.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- PAYMENT & SHIPPING -->
+  <section class="section" id="payments" aria-labelledby="payTitle">
+    <div class="container">
+      <div class="section-head center">
+        <div>
+          <p class="eyebrow" style="margin-bottom:12px">Payments &amp; delivery</p>
+          <h2 id="payTitle">Pay with protection. Tracked worldwide.</h2>
+        </div>
+      </div>
+      <div class="info-grid">
+        <article class="info-card">
+          <div class="info-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 5 6v6c0 4.2 3 7.4 7 9 4-1.6 7-4.8 7-9V6l-7-3Z"/><path d="m9 12 2 2 4-4"/></svg>
+          </div>
+          <h3>100% upfront payment</h3>
+          <p>Orders are paid in full before we buy. You’ll see the complete item + shipping total in your invoice first.</p>
+        </article>
+        <article class="info-card">
+          <div class="info-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+          </div>
+          <h3>Invoice within 24 hours</h3>
+          <p>After you send an order request, we email your PayPal invoice or Wise link within 24 hours.</p>
+        </article>
+        <article class="info-card">
+          <div class="info-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 10h18"/></svg>
+          </div>
+          <h3>PayPal Goods &amp; Services</h3>
+          <p>PayPal invoices are sent as Goods &amp; Services, so your order is covered by PayPal buyer protection (+4.4% fee).</p>
+        </article>
+        <article class="info-card">
+          <div class="info-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M4 12h16M4 17h10"/></svg>
+          </div>
+          <h3>Wise — lowest fees</h3>
+          <p>Prefer Wise? We email a secure payment link — usually the lowest-fee way to pay, with mid-market rates.</p>
+        </article>
+        <article class="info-card">
+          <div class="info-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h11v9H3z"/><path d="M14 9h4l3 3v3h-7z"/><circle cx="7" cy="18" r="1.8"/><circle cx="17" cy="18" r="1.8"/></svg>
+          </div>
+          <h3>K-Packet &amp; EMS worldwide</h3>
+          <p>Tracked shipping to your country. K-Packet for standard parcels under 2kg, EMS when you need it faster — or Hold &amp; Combine with other orders.</p>
+        </article>
+        <article class="info-card">
+          <div class="info-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M5 8l7-5 7 5M5 8v8l7 5 7-5V8"/></svg>
+          </div>
+          <h3>Customs &amp; duties</h3>
+          <p>Any customs duties or import taxes charged on arrival are the buyer’s responsibility.</p>
+        </article>
+      </div>
+      <p class="section-note center">Item prices on this page are in USD and include Korea handling &amp; packing. International shipping is quoted by country before you pay.</p>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section section-alt" id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head center">
+        <div>
+          <p class="eyebrow" style="margin-bottom:12px">Good to know</p>
+          <h2 id="faqTitle">Frequently asked questions</h2>
+        </div>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>Is sending a request a payment?</summary>
+          <p>No. Sending your order request costs nothing. We check availability and shipping for your country, then email your total with a PayPal Goods &amp; Services invoice or Wise link within 24 hours.</p>
+        </details>
+        <details>
+          <summary>How and when do I pay?</summary>
+          <p>Payment is 100% upfront, after you accept the invoice total. Choose PayPal Goods &amp; Services (buyer protection, +4.4% fee) or Wise (usually the lowest fee). We never ask for card numbers or bank logins.</p>
+        </details>
+        <details>
+          <summary>Which shipping methods are available?</summary>
+          <p>K-Packet (standard tracked shipping, under 2kg), EMS (fast tracked shipping), or Hold &amp; Combine — we keep your items in Seoul and ship them together with your other orders when you’re ready. Shipping is quoted by country before you pay.</p>
+        </details>
+        <details>
+          <summary>Are customs duties included?</summary>
+          <p>No. Any customs duties or import taxes charged on arrival are the buyer’s responsibility.</p>
+        </details>
+        <details>
+          <summary>How much does a custom request cost?</summary>
+          <p>Item price + 15% proxy fee (minimum ₩5,000) + shipping. We confirm availability and quote the full total before you pay anything.</p>
+        </details>
+        <details>
+          <summary>What if an item is unavailable?</summary>
+          <p>We check stock before sending your invoice — you only pay once we’ve confirmed your item. If it can’t be found, we’ll tell you before any payment is made.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <img src="assets/logo.png" alt="" width="46" height="46">
+      <div>
+        <strong>K-Pick Direct</strong>
+        <p>Korea proxy &amp; personal shopper — buying in Seoul and shipping worldwide.</p>
+      </div>
+    </div>
+    <div class="footer-meta">
+      <p>Follow us on X · Threads · Instagram · TikTok — <strong>@kpick_direct</strong></p>
+      <p><a href="https://docs.google.com/forms/d/e/1FAIpQLSfqnXTfxF_XgbTJG7s0_oKM3t2aJLwVPfqL4hC4gBLetCNXiA/viewform" target="_blank" rel="noopener">Open the plain order form ↗</a></p>
+      <p class="copyright">© 2026 K-Pick Direct. Prices in USD and include Korea handling &amp; packing. Shipping, customs duties and import taxes are quoted separately and are the buyer’s responsibility.</p>
+    </div>
+  </div>
+</footer>
+
+<!-- FIXED ORDER BAR -->
+<div class="order-bar-wrap" id="orderBarWrap" hidden>
+  <button type="button" class="order-bar" id="orderBar" aria-haspopup="dialog" aria-controls="drawer">
+    <span class="order-bar-info">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 7h12l1 13H5L6 7Z"/><path d="M9 7V5a3 3 0 0 1 6 0v2"/></svg>
+      <span class="order-bar-text" id="orderBarText">Your order</span>
+    </span>
+    <span class="order-bar-cta">Review order →</span>
+  </button>
+</div>
+
+<!-- ORDER DRAWER -->
+<div class="drawer-backdrop" id="drawerBackdrop" hidden></div>
+<aside class="drawer" id="drawer" role="dialog" aria-modal="true" aria-labelledby="drawerTitle" aria-hidden="true">
+  <header class="drawer-head">
+    <div>
+      <p class="eyebrow" id="drawerEyebrow">Order request</p>
+      <h2 id="drawerTitle">Your order</h2>
+    </div>
+    <button type="button" class="icon-btn" id="drawerClose" aria-label="Close order panel">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+    </button>
+  </header>
+
+  <div class="drawer-body" id="drawerBody">
+
+    <!-- STEP 1: CART -->
+    <section id="stepCart" class="drawer-step" aria-label="Your order">
+      <div id="cartEmpty" class="empty-state">
+        <div class="empty-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 7h12l1 13H5L6 7Z"/><path d="M9 7V5a3 3 0 0 1 6 0v2"/></svg>
+        </div>
+        <h3>Your order is empty</h3>
+        <p>Add a pick from this week or send us a custom Korea request.</p>
+        <button type="button" class="btn btn-primary" id="emptyBrowseBtn">Browse this week’s picks</button>
+      </div>
+
+      <div id="cartContent" hidden>
+        <ul class="cart-list" id="cartList"></ul>
+        <div class="cart-total">
+          <span>Item subtotal</span>
+          <strong id="cartSubtotal">$0</strong>
+        </div>
+        <p class="fineprint">Shipping isn’t included yet — we quote K-Packet or EMS for your country and add it to your invoice.</p>
+        <button type="button" class="btn btn-primary btn-block btn-lg" id="toDetailsBtn" style="margin-top:16px">Continue to your details →</button>
+      </div>
+    </section>
+
+    <!-- STEP 2: DETAILS -->
+    <section id="stepDetails" class="drawer-step" hidden aria-label="Your details">
+      <button type="button" class="text-link" id="backToCart">← Back to order</button>
+      <div class="mini-summary" id="detailsSummary"></div>
+
+      <form id="orderForm" action="https://docs.google.com/forms/d/e/1FAIpQLSfqnXTfxF_XgbTJG7s0_oKM3t2aJLwVPfqL4hC4gBLetCNXiA/formResponse" method="POST">
+        <label class="field" for="fHandle">
+          <span class="field-label">Your social handle <em>required</em></span>
+          <input type="text" id="fHandle" name="handle" required placeholder="@yourhandle (X / Instagram / Threads)" autocomplete="off">
+        </label>
+        <label class="field" for="fEmail">
+          <span class="field-label">Email <em>required · for your invoice &amp; tracking</em></span>
+          <input type="email" id="fEmail" name="email" required placeholder="you@example.com" autocomplete="email" inputmode="email">
+        </label>
+        <div class="form-row">
+          <label class="field" for="fCountry">
+            <span class="field-label">Ship to country <em>required</em></span>
+            <input type="text" id="fCountry" name="country" required placeholder="United States" autocomplete="country-name">
+          </label>
+          <label class="field" for="fPostal">
+            <span class="field-label">Postal code <em>required</em></span>
+            <input type="text" id="fPostal" name="postal" required placeholder="10001" autocomplete="postal-code">
+          </label>
+        </div>
+
+        <fieldset class="fieldset">
+          <legend class="field-label">Payment method <em>required</em></legend>
+          <label class="choice">
+            <input type="radio" name="payment" value="Wise (Recommended - lowest fee)" checked required>
+            <span><strong>Wise</strong><small>Recommended — lowest fee</small></span>
+          </label>
+          <label class="choice">
+            <input type="radio" name="payment" value="PayPal (G&S +4.4% fee)">
+            <span><strong>PayPal — Goods &amp; Services</strong><small>Buyer protection · +4.4% fee</small></span>
+          </label>
+        </fieldset>
+
+        <fieldset class="fieldset">
+          <legend class="field-label">Shipping preference <em>required</em></legend>
+          <label class="choice">
+            <input type="radio" name="shipping" value="K-Packet (Standard under 2kg)" checked required>
+            <span><strong>K-Packet</strong><small>Standard tracked · under 2kg</small></span>
+          </label>
+          <label class="choice">
+            <input type="radio" name="shipping" value="EMS (Fast)">
+            <span><strong>EMS</strong><small>Fast tracked shipping</small></span>
+          </label>
+          <label class="choice">
+            <input type="radio" name="shipping" value="Hold &amp; Combine with other orders">
+            <span><strong>Hold &amp; Combine</strong><small>Keep in Seoul &amp; ship with your other orders</small></span>
+          </label>
+        </fieldset>
+
+        <label class="agree" for="fAgree">
+          <input type="checkbox" id="fAgree" name="agree" required>
+          <span>I understand <strong>100% upfront payment</strong> is required and <strong>customs duties are the buyer’s responsibility</strong>.</span>
+        </label>
+
+        <p class="fineprint">You’re not paying now. We confirm availability and email your total with a PayPal invoice (Goods &amp; Services) or Wise link within 24 hours.</p>
+
+        <button type="submit" class="btn btn-primary btn-block btn-lg" id="submitBtn" style="margin-top:14px">Send order request</button>
+
+        <div class="form-error" id="formError" role="alert" hidden></div>
+
+        <p class="fallback-link"><a href="#" id="prefillLink" target="_blank" rel="noopener">Trouble submitting? Open this request in the Google Form instead ↗</a></p>
+      </form>
+    </section>
+
+    <!-- STEP 3: DONE -->
+    <section id="stepDone" class="drawer-step" hidden aria-label="Request sent">
+      <div class="done-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+      </div>
+      <h3>Request sent!</h3>
+      <p class="done-lead">Thanks — your order request is in. We’ll reply to <strong id="doneEmail"></strong> with your total and a <strong>PayPal Goods &amp; Services invoice</strong> or <strong>Wise link</strong> within 24 hours.</p>
+      <div class="done-summary" id="doneSummary"></div>
+      <p class="fineprint">No payment is taken on this page. If you don’t see an email from us within 24 hours, check your spam folder or DM <strong>@kpick_direct</strong>.</p>
+      <div class="done-backup">
+        <p class="fineprint" style="margin-top:0"><strong>Not sure it went through?</strong> You can also send the same request through the Google Form:</p>
+        <a href="#" id="donePrefillLink" class="btn btn-ghost btn-block" target="_blank" rel="noopener">Open the prefilled form ↗</a>
+      </div>
+      <button type="button" class="btn btn-primary btn-block" id="doneClose">Done</button>
+    </section>
+
+  </div>
+</aside>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function () {
+  'use strict';
+
+  /* ---------- Google Form integration ---------- */
+  var FORM_ID = '1FAIpQLSfqnXTfxF_XgbTJG7s0_oKM3t2aJLwVPfqL4hC4gBLetCNXiA';
+  var FORM_VIEW = 'https://docs.google.com/forms/d/e/' + FORM_ID + '/viewform';
+  var FORM_ACTION = 'https://docs.google.com/forms/d/e/' + FORM_ID + '/formResponse';
+  var ENTRY = {
+    handle: 'entry.2103591164',
+    email: 'entry.1042123227',
+    products: 'entry.1530127166',
+    destination: 'entry.2048917463',
+    payment: 'entry.49551037',
+    shipping: 'entry.1577182154',
+    agreement: 'entry.1088102320'
+  };
+  var AGREEMENT_TEXT = "I understand 100% upfront payment is required and customs duties are buyer's responsibility.";
+
+  /* ---------- Product data (must match the cards in the page) ---------- */
+  var PRODUCTS = {
+    muzigae: {
+      brand: 'MUZIGAE MANSION',
+      name: 'Objet Liquid Tint 6ml',
+      price: 11,
+      img: 'assets/muzigae-objet-liquid-tint.jpg',
+      media: 'media-blush',
+      shade: true
+    },
+    roundlab: {
+      brand: 'ROUND LAB',
+      name: 'Birch Juice Drop Serum 50ml',
+      price: 12,
+      img: 'assets/roundlab-birch-juice-drop-serum.png',
+      media: 'media-ice'
+    },
+    jsm: {
+      brand: 'JUNG SAEM MOOL',
+      name: 'Essential Skin Nuder Cushion 14g',
+      price: 16,
+      img: 'assets/jungsaemmool-skin-nuder-cushion.png',
+      media: 'media-sand',
+      shade: true,
+      fixedOption: '#19 Light'
+    },
+    medipeel: {
+      brand: 'MEDIPEEL',
+      name: 'Phyto Cica-nol B5 Shot Serum 3000 50g',
+      price: 17,
+      img: 'assets/medipeel-phyto-cica-nol-b5-serum.jpg',
+      media: 'media-mint'
+    },
+    dasique: {
+      brand: 'dasique',
+      name: 'Melting Candy Balm 1.5g',
+      price: 11,
+      bulkPrice: 9,
+      bulkMin: 2,
+      img: 'assets/dasique-melting-candy-balm.jpg',
+      media: 'media-rose',
+      shade: true
+    }
+  };
+  var MAX_QTY = 10;
+  var STORE_KEY = 'kpick_order_v1';
+
+  /* ---------- State ---------- */
+  var cart = loadCart();
+  var currentStep = 'cart';
+  var lastFocus = null;
+  var toastTimer = null;
+
+  /* ---------- Helpers ---------- */
+  function $(id) { return document.getElementById(id); }
+  function esc(s) {
+    return String(s == null ? '' : s)
+      .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+  }
+  function escAttr(s) { return esc(s); }
+  function truncate(s, n) { return s.length > n ? s.slice(0, n - 1) + '…' : s; }
+  function uid(prefix) { return prefix + Date.now().toString(36) + Math.random().toString(36).slice(2, 7); }
+
+  function loadCart() {
+    try {
+      var raw = localStorage.getItem(STORE_KEY);
+      var arr = JSON.parse(raw || '[]');
+      if (!Array.isArray(arr)) return [];
+      return arr.filter(function (it) {
+        return it && (it.id === 'custom' ? typeof it.option === 'string' && it.option.trim() : !!PRODUCTS[it.id]);
+      }).map(function (it) {
+        return {
+          id: it.id,
+          key: it.key || uid(it.id === 'custom' ? 'c' : 'p'),
+          qty: it.id === 'custom' ? 1 : Math.max(1, Math.min(MAX_QTY, parseInt(it.qty, 10) || 1)),
+          option: typeof it.option === 'string' ? it.option : ''
+        };
+      });
+    } catch (e) { return []; }
+  }
+  function saveCart() {
+    try { localStorage.setItem(STORE_KEY, JSON.stringify(cart)); } catch (e) {}
+  }
+
+  function unitPrice(item) {
+    var p = PRODUCTS[item.id];
+    if (!p) return 0;
+    if (p.bulkPrice && item.qty >= p.bulkMin) return p.bulkPrice;
+    return p.price;
+  }
+  function lineTotal(item) {
+    if (item.id === 'custom') return null;
+    return unitPrice(item) * item.qty;
+  }
+  function pricingSummary() {
+    var subtotal = 0, count = 0, hasCustom = false;
+    cart.forEach(function (it) {
+      if (it.id === 'custom') { count += 1; hasCustom = true; }
+      else { count += it.qty; subtotal += lineTotal(it); }
+    });
+    return { subtotal: subtotal, count: count, hasCustom: hasCustom };
+  }
+  function fullName(it) {
+    if (it.id === 'custom') return 'Custom Korea Request';
+    var p = PRODUCTS[it.id];
+    return p.brand + ' ' + p.name;
+  }
+
+  /* ---------- Cart ---------- */
+  function addItem(id, qty, option) {
+    option = (option || '').replace(/\s+/g, ' ').trim();
+    if (id === 'custom') {
+      if (!option) return false;
+      cart.push({ id: 'custom', key: uid('c'), qty: 1, option: option });
+    } else {
+      var p = PRODUCTS[id];
+      if (!p) return false;
+      if (id === 'jsm') option = p.fixedOption;
+      var existing = cart.find(function (it) {
+        return it.id === id && (it.option || '').toLowerCase() === option.toLowerCase();
+      });
+      if (existing) {
+        existing.qty = Math.min(MAX_QTY, existing.qty + (qty || 1));
+        if (option) existing.option = option;
+      } else {
+        cart.push({ id: id, key: uid('p'), qty: Math.max(1, Math.min(MAX_QTY, qty || 1)), option: option });
+      }
+    }
+    saveCart();
+    renderAll();
+    return true;
+  }
+
+  function removeItem(idx) {
+    if (idx < 0 || idx >= cart.length) return;
+    cart.splice(idx, 1);
+    saveCart();
+    renderAll();
+  }
+
+  function changeQty(idx, delta) {
+    var it = cart[idx];
+    if (!it || it.id === 'custom') return;
+    it.qty = Math.max(1, Math.min(MAX_QTY, it.qty + delta));
+    saveCart();
+    renderAll();
+  }
+
+  function renderCart() {
+    var empty = $('cartEmpty');
+    var content = $('cartContent');
+    var list = $('cartList');
+    if (cart.length === 0) {
+      empty.hidden = false;
+      content.hidden = true;
+      list.innerHTML = '';
+      return;
+    }
+    empty.hidden = true;
+    content.hidden = false;
+
+    list.innerHTML = cart.map(function (it, idx) {
+      if (it.id === 'custom') {
+        return '<li class="cart-item" data-idx="' + idx + '">' +
+          '<div class="cart-thumb" style="background:#fff"><span class="custom-thumb" aria-hidden="true">✦</span></div>' +
+          '<div class="cart-info">' +
+            '<p class="brand-label">Custom request</p>' +
+            '<p class="cart-name">Custom Korea Request</p>' +
+            '<p class="cart-option">' + esc(it.option) + '</p>' +
+            '<div class="cart-controls">' +
+              '<span class="cart-quote">Quote before payment</span>' +
+              '<button type="button" class="remove-btn" data-remove="' + idx + '">Remove</button>' +
+            '</div>' +
+          '</div>' +
+        '</li>';
+      }
+      var p = PRODUCTS[it.id];
+      var lt = lineTotal(it);
+      var opt = p.shade ? 'Shade: ' + esc(it.option || 'to be confirmed') : '';
+      var bulkNote = (p.bulkPrice && it.qty >= p.bulkMin) ? '2+ price: $' + p.bulkPrice + ' each' : '';
+      return '<li class="cart-item" data-idx="' + idx + '">' +
+        '<div class="cart-thumb ' + p.media + '"><img src="' + p.img + '" alt="" loading="lazy"></div>' +
+        '<div class="cart-info">' +
+          '<p class="brand-label">' + esc(p.brand) + '</p>' +
+          '<p class="cart-name">' + esc(p.name) + '</p>' +
+          (opt ? '<p class="cart-option">' + opt + '</p>' : '') +
+          '<div class="cart-controls">' +
+            '<div class="stepper" role="group" aria-label="Quantity">' +
+              '<button type="button" class="stepper-btn" data-cart-step="-1" data-idx="' + idx + '" aria-label="Decrease quantity"' + (it.qty <= 1 ? ' disabled' : '') + '>−</button>' +
+              '<span class="stepper-val">' + it.qty + '</span>' +
+              '<button type="button" class="stepper-btn" data-cart-step="1" data-idx="' + idx + '" aria-label="Increase quantity"' + (it.qty >= MAX_QTY ? ' disabled' : '') + '>+</button>' +
+            '</div>' +
+            '<span class="cart-line-price">$' + lt + '</span>' +
+            '<button type="button" class="remove-btn" data-remove="' + idx + '">Remove</button>' +
+          '</div>' +
+          (bulkNote ? '<p class="cart-bulk">' + bulkNote + '</p>' : '') +
+        '</div>' +
+      '</li>';
+    }).join('');
+
+    var s = pricingSummary();
+    $('cartSubtotal').textContent = '$' + s.subtotal + (s.hasCustom ? ' + quote' : '');
+  }
+
+  function renderDetailsSummary() {
+    var box = $('detailsSummary');
+    if (cart.length === 0) { box.innerHTML = ''; return; }
+    var s = pricingSummary();
+    var rows = cart.map(function (it) {
+      if (it.id === 'custom') {
+        return '<li><span>✦ Custom request: ' + esc(truncate(it.option, 64)) + '</span><span>Quote</span></li>';
+      }
+      var p = PRODUCTS[it.id];
+      var opt = p.shade ? ' (' + esc(it.option || 'shade TBC') + ')' : '';
+      return '<li><span>' + it.qty + '× ' + esc(p.brand) + ' ' + esc(p.name) + opt + '</span><span>$' + lineTotal(it) + '</span></li>';
+    }).join('');
+    box.innerHTML = '<p class="mini-title">Your request · ' + s.count + ' item' + (s.count === 1 ? '' : 's') + '</p>' +
+      '<ul>' + rows + '</ul>' +
+      '<p class="mini-total"><span>Item subtotal</span><span>$' + s.subtotal + ' USD' + (s.hasCustom ? ' + quote' : '') + '</span></p>' +
+      '<p class="fineprint">Shipping quoted separately · prices in USD</p>';
+  }
+
+  function renderOrderBar() {
+    var wrap = $('orderBarWrap');
+    var s = pricingSummary();
+    if (cart.length === 0) {
+      wrap.hidden = true;
+      document.body.classList.remove('has-order');
+      return;
+    }
+    wrap.hidden = false;
+    document.body.classList.add('has-order');
+    var money = s.subtotal > 0 ? '$' + s.subtotal + (s.hasCustom ? ' + quote' : '') : 'quote';
+    $('orderBarText').textContent = s.count + ' item' + (s.count === 1 ? '' : 's') + ' · ' + money;
+    var pill = $('headerCount');
+    pill.hidden = false;
+    pill.textContent = String(s.count);
+  }
+
+  function renderAll() {
+    renderCart();
+    renderDetailsSummary();
+    renderOrderBar();
+    if (cart.length === 0) {
+      $('headerCount').hidden = true;
+    }
+  }
+
+  /* ---------- Drawer ---------- */
+  function showStep(name) {
+    currentStep = name;
+    $('stepCart').hidden = (name !== 'cart');
+    $('stepDetails').hidden = (name !== 'details');
+    $('stepDone').hidden = (name !== 'done');
+    $('drawerTitle').textContent = name === 'cart' ? 'Your order' : (name === 'details' ? 'Your details' : 'Request sent');
+    $('drawerEyebrow').textContent = name === 'done' ? 'Thank you' : 'Order request';
+    $('drawerBody').scrollTop = 0;
+    if (name === 'details') renderDetailsSummary();
+  }
+
+  function openDrawer(step) {
+    lastFocus = document.activeElement;
+    renderAll();
+    showStep(step || 'cart');
+    $('drawerBackdrop').hidden = false;
+    $('drawer').classList.add('open');
+    $('drawer').setAttribute('aria-hidden', 'false');
+    document.body.classList.add('drawer-open');
+    window.setTimeout(function () {
+      try { $('drawerClose').focus({ preventScroll: true }); } catch (e) {}
+    }, 60);
+  }
+
+  function closeDrawer() {
+    $('drawer').classList.remove('open');
+    $('drawer').setAttribute('aria-hidden', 'true');
+    $('drawerBackdrop').hidden = true;
+    document.body.classList.remove('drawer-open');
+    if (currentStep === 'done') {
+      showStep('cart');
+      resetOrderForm();
+    }
+    if (lastFocus && typeof lastFocus.focus === 'function') {
+      try { lastFocus.focus({ preventScroll: true }); } catch (e) {}
+    }
+  }
+
+  function resetOrderForm() {
+    var form = $('orderForm');
+    if (form && typeof form.reset === 'function') form.reset();
+    var err = $('formError');
+    if (err) { err.hidden = true; err.innerHTML = ''; }
+  }
+
+  /* ---------- Toast ---------- */
+  function showToast(msg) {
+    var t = $('toast');
+    t.textContent = msg;
+    t.classList.add('show');
+    window.clearTimeout(toastTimer);
+    toastTimer = window.setTimeout(function () { t.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- Google Form payload ---------- */
+  function productsText() {
+    var lines = cart.map(function (it) {
+      if (it.id === 'custom') {
+        return 'Custom Korea Request: ' + it.option.replace(/\s+/g, ' ').trim() + ' (quote requested)';
+      }
+      var p = PRODUCTS[it.id];
+      var up = unitPrice(it);
+      var line = it.qty + 'x ' + p.brand + ' ' + p.name + ' — $' + up + ' each';
+      if (p.bulkPrice && it.qty >= p.bulkMin) line += ' (2+ bundle price)';
+      if (p.shade) line += ' [Shade: ' + (it.option || 'to be confirmed') + ']';
+      return line;
+    });
+    var s = pricingSummary();
+    if (s.subtotal > 0) {
+      lines.push('Estimated item subtotal: $' + s.subtotal + ' USD' + (s.hasCustom ? ' + custom request(s) to be quoted' : '') + ' (international shipping quoted separately)');
+    } else if (s.hasCustom) {
+      lines.push('Custom request(s) to be quoted (international shipping quoted separately)');
+    }
+    return lines.join('\n');
+  }
+
+  function collectFormValues() {
+    var form = $('orderForm');
+    var pay = form.querySelector('input[name="payment"]:checked');
+    var ship = form.querySelector('input[name="shipping"]:checked');
+    return {
+      handle: $('fHandle').value.trim(),
+      email: $('fEmail').value.trim(),
+      country: $('fCountry').value.trim(),
+      postal: $('fPostal').value.trim(),
+      payment: pay ? pay.value : '',
+      shipping: ship ? ship.value : '',
+      agree: $('fAgree').checked
+    };
+  }
+
+  function buildParams() {
+    var v = collectFormValues();
+    var params = new URLSearchParams();
+    params.set(ENTRY.handle, v.handle);
+    params.set(ENTRY.email, v.email);
+    params.set(ENTRY.products, productsText());
+    params.set(ENTRY.destination, [v.country, v.postal].filter(Boolean).join(', '));
+    if (v.payment) params.set(ENTRY.payment, v.payment);
+    if (v.shipping) params.set(ENTRY.shipping, v.shipping);
+    if (v.agree) params.set(ENTRY.agreement, AGREEMENT_TEXT);
+    return params;
+  }
+
+  function prefillUrl() {
+    var params = buildParams();
+    var url = new URL(FORM_VIEW);
+    url.searchParams.set('usp', 'pp_url');
+    params.forEach(function (val, key) {
+      if (val) url.searchParams.set(key, val);
+    });
+    return url.toString();
+  }
+
+  function postToForm(params) {
+    return new Promise(function (resolve) {
+      var controller = new AbortController();
+      var timer = window.setTimeout(function () { controller.abort(); }, 15000);
+      fetch(FORM_ACTION, {
+        method: 'POST',
+        mode: 'no-cors',
+        headers: { 'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8' },
+        body: params.toString(),
+        signal: controller.signal
+      }).then(function () {
+        window.clearTimeout(timer);
+        resolve(true);
+      }).catch(function () {
+        window.clearTimeout(timer);
+        resolve(false);
+      });
+    });
+  }
+
+  function renderDone(snapshot, prefill) {
+    $('doneEmail').textContent = snapshot.email;
+    var rows = snapshot.items.map(function (it) {
+      if (it.id === 'custom') {
+        return '<li><span>✦ Custom request: ' + esc(truncate(it.option, 70)) + '</span><span>Quote</span></li>';
+      }
+      var p = PRODUCTS[it.id];
+      var lt = lineTotal(it);
+      var opt = p.shade ? ' (' + esc(it.option || 'shade TBC') + ')' : '';
+      return '<li><span>' + it.qty + '× ' + esc(p.brand) + ' ' + esc(p.name) + opt + '</span><span>$' + lt + '</span></li>';
+    }).join('');
+    var s = { subtotal: snapshot.subtotal, hasCustom: snapshot.hasCustom };
+    $('doneSummary').innerHTML = '<p class="mini-title">Your request</p><ul>' + rows + '</ul>' +
+      '<p class="mini-total"><span>Estimated item subtotal</span><span>$' + s.subtotal + ' USD' + (s.hasCustom ? ' + quote' : '') + '</span></p>' +
+      '<p class="fineprint">Shipping is quoted separately and confirmed by email. Customs duties are the buyer’s responsibility.</p>';
+    $('donePrefillLink').href = prefill;
+  }
+
+  /* ---------- Events ---------- */
+  $('openOrderBtn').addEventListener('click', function () { openDrawer('cart'); });
+  $('orderBar').addEventListener('click', function () { openDrawer('cart'); });
+  $('drawerClose').addEventListener('click', closeDrawer);
+  $('doneClose').addEventListener('click', closeDrawer);
+  $('drawerBackdrop').addEventListener('click', closeDrawer);
+  $('emptyBrowseBtn').addEventListener('click', function () {
+    closeDrawer();
+    var picks = document.getElementById('picks');
+    if (picks) picks.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  });
+  $('toDetailsBtn').addEventListener('click', function () {
+    if (cart.length === 0) return;
+    showStep('details');
+  });
+  $('backToCart').addEventListener('click', function () { showStep('cart'); });
+
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && $('drawer').classList.contains('open')) closeDrawer();
+  });
+
+  /* Product quantity steppers + add buttons (event delegation) */
+  document.addEventListener('click', function (e) {
+    var stepBtn = e.target.closest('[data-step]');
+    if (stepBtn && stepBtn.closest('[data-product]')) {
+      var holder = stepBtn.closest('[data-product]');
+      var valEl = holder.querySelector('[data-qty]');
+      var v = parseInt(valEl.textContent, 10) || 1;
+      v = Math.max(1, Math.min(MAX_QTY, v + parseInt(stepBtn.dataset.step, 10)));
+      valEl.textContent = String(v);
+      var minus = holder.querySelector('[data-step="-1"]');
+      if (minus) minus.disabled = (v <= 1);
+      var plus = holder.querySelector('[data-step="1"]');
+      if (plus) plus.disabled = (v >= MAX_QTY);
+      return;
+    }
+
+    var addBtn = e.target.closest('[data-add]');
+    if (addBtn) {
+      var id = addBtn.dataset.add;
+      var card = addBtn.closest('[data-product]');
+      var qtyEl = card.querySelector('[data-qty]');
+      var qty = parseInt(qtyEl.textContent, 10) || 1;
+      var optEl = card.querySelector('[data-option]');
+      var opt = optEl ? optEl.value : '';
+      if (addItem(id, qty, opt)) {
+        qtyEl.textContent = '1';
+        var m = card.querySelector('[data-step="-1"]');
+        if (m) m.disabled = true;
+        var p = card.querySelector('[data-step="1"]');
+        if (p) p.disabled = false;
+        flashAdded(addBtn);
+        showToast('Added to your order');
+      }
+    }
+  });
+
+  function flashAdded(btn) {
+    if (btn.dataset.busy === '1') return;
+    btn.dataset.busy = '1';
+    var original = btn.textContent;
+    btn.textContent = 'Added ✓';
+    window.setTimeout(function () {
+      btn.textContent = original;
+      delete btn.dataset.busy;
+    }, 1300);
+  }
+
+  /* Custom request add */
+  $('addCustomBtn').addEventListener('click', function () {
+    var ta = $('customText');
+    var desc = ta.value.replace(/\s+/g, ' ').trim();
+    if (!desc) {
+      ta.classList.add('invalid');
+      ta.focus();
+      showToast('Please describe the item first');
+      window.setTimeout(function () { ta.classList.remove('invalid'); }, 1400);
+      return;
+    }
+    if (addItem('custom', 1, desc)) {
+      ta.value = '';
+      showToast('Custom request added');
+    }
+  });
+
+  /* Cart list controls */
+  $('cartList').addEventListener('click', function (e) {
+    var removeBtn = e.target.closest('[data-remove]');
+    if (removeBtn) {
+      removeItem(parseInt(removeBtn.dataset.remove, 10));
+      return;
+    }
+    var stepBtn = e.target.closest('[data-cart-step]');
+    if (stepBtn) {
+      changeQty(parseInt(stepBtn.dataset.idx, 10), parseInt(stepBtn.dataset.cartStep, 10));
+    }
+  });
+
+  /* Keep the fallback link current */
+  function refreshPrefill() {
+    var a = $('prefillLink');
+    if (a) a.href = prefillUrl();
+  }
+  $('orderForm').addEventListener('input', refreshPrefill);
+  $('orderForm').addEventListener('change', refreshPrefill);
+  $('prefillLink').addEventListener('click', function (e) {
+    e.currentTarget.href = prefillUrl();
+  });
+
+  /* Submit */
+  $('orderForm').addEventListener('submit', function (e) {
+    e.preventDefault();
+    if (cart.length === 0) {
+      showStep('cart');
+      return;
+    }
+    var form = e.currentTarget;
+    if (typeof form.reportValidity === 'function' && !form.reportValidity()) return;
+
+    var params = buildParams();
+    var prefill = prefillUrl();
+    $('prefillLink').href = prefill;
+
+    var err = $('formError');
+    err.hidden = true;
+    err.innerHTML = '';
+
+    var s = pricingSummary();
+    var snapshot = {
+      items: cart.map(function (it) { return { id: it.id, qty: it.qty, option: it.option }; }),
+      subtotal: s.subtotal,
+      hasCustom: s.hasCustom,
+      email: collectFormValues().email
+    };
+
+    var btn = $('submitBtn');
+    btn.disabled = true;
+    btn.textContent = 'Sending request…';
+
+    postToForm(params).then(function (ok) {
+      btn.disabled = false;
+      btn.textContent = 'Send order request';
+      if (ok) {
+        renderDone(snapshot, prefill);
+        cart = [];
+        saveCart();
+        renderAll();
+        resetOrderForm();
+        showStep('done');
+        try { $('drawerBody').focus({ preventScroll: true }); } catch (err2) {}
+      } else {
+        err.hidden = false;
+        err.innerHTML = '<strong>Automatic submission didn’t go through.</strong> Nothing is lost — open the prefilled Google Form and press <em>Submit</em>.' +
+          '<a class="btn btn-primary btn-block" href="' + escAttr(prefill) + '" target="_blank" rel="noopener">Open the prefilled form ↗</a>';
+        try { err.scrollIntoView({ behavior: 'smooth', block: 'center' }); } catch (err3) {}
+      }
+    });
+  });
+
+  /* ---------- Init ---------- */
+  renderAll();
+})();
+</script>
+</body>
+</html>
