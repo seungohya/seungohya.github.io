@@ -73,7 +73,7 @@
   .hero::before{content:"";position:absolute;z-index:-1;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle at center,rgba(244,180,174,.5),rgba(244,180,174,0) 68%);top:-200px;right:-170px;pointer-events:none}
   .eyebrow{display:inline-flex;align-items:center;gap:8px;margin:0 0 14px;font-size:11.5px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
   .eyebrow .dot{width:7px;height:7px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px rgba(227,59,46,.15);flex-shrink:0}
-  .hero h1{font-family:var(--font-display);font-weight:600;font-size:clamp(2.3rem,7.6vw,4.05rem);line-height:1.04;letter-spacing:-.022em;margin:0 0 18px}
+  .hero h1{font-family:var(--font-display);font-weight:600;font-size:clamp(2.25rem,7vw,3.6rem);line-height:1.06;letter-spacing:-.022em;margin:0 0 18px;text-wrap:balance}
   .hero h1 em{font-style:italic;color:var(--accent)}
   .lede{font-size:clamp(1rem,2.6vw,1.12rem);color:var(--ink-2);max-width:530px;margin:0 0 26px}
   .hero-cta{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:24px}
@@ -93,8 +93,8 @@
   /* Featured hero product */
   .feature-card{position:relative;background:var(--surface);border:1px solid var(--line);border-radius:28px;box-shadow:var(--shadow);overflow:hidden}
   .feature-ribbon{position:absolute;top:16px;left:16px;z-index:2;display:inline-flex;align-items:center;gap:6px;background:var(--accent);color:#fff;font-size:10.5px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;padding:7px 12px;border-radius:999px;box-shadow:0 8px 18px -10px rgba(227,59,46,.8)}
-  .feature-media{background:radial-gradient(120% 120% at 20% 15%,#fdeae7 0%,#f4d5d1 48%,#eec4bf 100%);padding:22px 22px 14px;display:flex;align-items:center;justify-content:center}
-  .feature-media img{mix-blend-mode:multiply;width:100%;max-width:330px;aspect-ratio:1/1;object-fit:contain}
+  .feature-media{background:#eef0f3;aspect-ratio:1/.94;display:flex;align-items:center;justify-content:center;overflow:hidden}
+  .feature-media img{width:100%;height:100%;object-fit:cover;object-position:center}
   .feature-info{padding:18px 22px 24px}
   @media(min-width:640px){.feature-info{padding:22px 28px 28px}}
   .brand-label{margin:0 0 4px;font-size:10.5px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
@@ -145,7 +145,7 @@
   .product-card{display:flex;flex-direction:column;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow-sm);overflow:hidden;transition:transform .2s ease,box-shadow .2s ease}
   @media(min-width:640px){.product-card:hover{transform:translateY(-3px);box-shadow:0 24px 42px -24px rgba(18,38,74,.42)}}
   .product-media{position:relative;display:flex;align-items:center;justify-content:center;padding:14px;aspect-ratio:1/1;overflow:hidden}
-  .product-media img{mix-blend-mode:multiply;width:100%;height:100%;object-fit:contain}
+  .product-media img{width:100%;height:100%;object-fit:contain}
   .media-tag{position:absolute;top:12px;left:12px;z-index:2;font-size:10px;font-weight:800;letter-spacing:.07em;text-transform:uppercase;background:rgba(255,255,255,.82);backdrop-filter:blur(6px);border:1px solid var(--line-soft);border-radius:999px;padding:5px 9px;color:var(--ink-2)}
   .media-blush{background:radial-gradient(110% 110% at 20% 15%,#fceae7,#f1d4d4)}
   .media-ice{background:radial-gradient(110% 110% at 20% 15%,#eaf6ff,#cfe6f9)}
@@ -245,7 +245,7 @@
   .cart-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:12px}
   .cart-item{display:flex;gap:12px;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:12px}
   .cart-thumb{width:66px;height:66px;border-radius:12px;flex-shrink:0;display:flex;align-items:center;justify-content:center;overflow:hidden;border:1px solid var(--line-soft);background:#fff}
-  .cart-thumb img{width:100%;height:100%;object-fit:contain;mix-blend-mode:multiply;padding:4px}
+  .cart-thumb img{width:100%;height:100%;object-fit:contain;padding:4px}
   .custom-thumb{font-size:24px;color:var(--accent)}
   .cart-info{flex:1;min-width:0}
   .cart-info .brand-label{font-size:9.5px;margin-bottom:2px}
@@ -483,7 +483,7 @@
         <article class="product-card" data-product="medipeel">
           <div class="product-media media-mint">
             <span class="media-tag">Serum · 50g</span>
-            <img src="assets/medipeel-phyto-cica-nol-b5-serum.jpg" alt="MEDIPEEL Phyto Cica-nol B5 Shot Serum 3000 50g bottle" width="1000" height="1120" loading="lazy">
+            <img src="assets/medipeel-phyto-cica-nol-b5-serum.png" alt="MEDIPEEL Phyto Cica-nol B5 Shot Serum 3000 50g bottle" width="1000" height="1120" loading="lazy">
           </div>
           <div class="product-body">
             <p class="brand-label">MEDIPEEL</p>
@@ -508,7 +508,7 @@
         <article class="product-card" data-product="dasique">
           <div class="product-media media-rose">
             <span class="media-tag">Lip balm · 1.5g</span>
-            <img src="assets/dasique-melting-candy-balm.jpg" alt="dasique Melting Candy Balm sticks in ten candy shades" width="640" height="640" loading="lazy">
+            <img src="assets/dasique-melting-candy-balm.png" alt="dasique Melting Candy Balm sticks in ten candy shades" width="640" height="640" loading="lazy">
           </div>
           <div class="product-body">
             <p class="brand-label">dasique</p>
@@ -896,7 +896,7 @@
       brand: 'MEDIPEEL',
       name: 'Phyto Cica-nol B5 Shot Serum 3000 50g',
       price: 17,
-      img: 'assets/medipeel-phyto-cica-nol-b5-serum.jpg',
+      img: 'assets/medipeel-phyto-cica-nol-b5-serum.png',
       media: 'media-mint'
     },
     dasique: {
@@ -905,7 +905,7 @@
       price: 11,
       bulkPrice: 9,
       bulkMin: 2,
-      img: 'assets/dasique-melting-candy-balm.jpg',
+      img: 'assets/dasique-melting-candy-balm.png',
       media: 'media-rose',
       shade: true
     }
