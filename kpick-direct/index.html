@@ -195,6 +195,7 @@
   .info-icon svg{width:20px;height:20px}
   .info-card h3{margin:0 0 6px;font-size:15.5px;font-weight:800}
   .info-card p{margin:0;font-size:13px;color:var(--ink-2)}
+  .price-note{margin:5px 0 0;font-size:11px;line-height:1.4;color:var(--muted)}
 
   /* Shipping & fee guide */
   .ship-guide{margin-top:34px;background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:24px 18px;box-shadow:var(--shadow-sm)}
@@ -384,6 +385,7 @@
       <p class="eyebrow"><span class="dot" aria-hidden="true"></span> Shipping worldwide from Seoul</p>
       <h1 id="heroTitle">Korean beauty finds, <em>picked &amp; shipped</em> from Seoul.</h1>
       <p class="lede">We buy the Korean products you can’t get abroad — cult K-beauty drops, skincare and more — and ship them to your door with K-Packet or EMS. You pay Seoul prices in USD, not the overseas markup.</p>
+      <p class="lede" style="font-size:14px;margin-top:-6px"><strong>Every USD price on this page is item + Korea handling &amp; packing.</strong> International shipping is quoted separately by country — see the <a href="#shipping-guide" style="text-decoration:underline;text-underline-offset:2px">K-Packet guide</a>.</p>
       <div class="hero-cta">
         <a class="btn btn-primary" href="#picks">Shop this week’s picks</a>
         <a class="btn btn-ghost" href="#custom">Request a custom item</a>
@@ -422,6 +424,7 @@
           <span class="price">$11</span>
           <span class="overseas">Overseas <s>$18</s></span>
         </div>
+        <p class="price-note">Item + Korea handling &amp; packing · shipping quoted separately by country</p>
         <label class="field field-compact">
           <span class="field-label">Shade <em>8 colors · optional, we’ll confirm by email</em></span>
           <input type="text" data-option placeholder="e.g. Sugar 034 or your favorite tone" autocomplete="off">
@@ -465,6 +468,7 @@
               <span class="price">$12</span>
               <span class="overseas">Overseas $21.70+</span>
             </div>
+            <p class="price-note">Item + Korea handling &amp; packing · shipping quoted separately by country</p>
             <div class="add-row">
               <div class="stepper" role="group" aria-label="Quantity">
                 <button type="button" class="stepper-btn" data-step="-1" aria-label="Decrease quantity" disabled>−</button>
@@ -490,6 +494,7 @@
               <span class="price">$16</span>
               <span class="overseas">Overseas $22–32</span>
             </div>
+            <p class="price-note">Item + Korea handling &amp; packing · shipping quoted separately by country</p>
             <div class="fixed-option"><span>Shade</span><strong>#19 Light</strong></div>
             <div class="add-row">
               <div class="stepper" role="group" aria-label="Quantity">
@@ -516,6 +521,7 @@
               <span class="price">$17</span>
               <span class="overseas">Overseas $28.80</span>
             </div>
+            <p class="price-note">Item + Korea handling &amp; packing · shipping quoted separately by country</p>
             <div class="add-row">
               <div class="stepper" role="group" aria-label="Quantity">
                 <button type="button" class="stepper-btn" data-step="-1" aria-label="Decrease quantity" disabled>−</button>
@@ -542,6 +548,7 @@
               <span class="overseas">Overseas $11.40–19</span>
               <span class="bulk-badge">2+ → $9 each</span>
             </div>
+            <p class="price-note">Item + Korea handling &amp; packing · shipping quoted separately by country</p>
             <label class="field field-compact">
               <span class="field-label">Shade <em>10 colors · optional, we’ll confirm by email</em></span>
               <input type="text" data-option placeholder="Tell us your shade (10 colors)" autocomplete="off">
@@ -761,6 +768,10 @@
           <p>K-Packet (standard tracked shipping, under 2kg), EMS (fast tracked shipping), or Hold &amp; Combine — we keep your items in Seoul and ship them together with your other orders when you’re ready. Shipping is quoted by country before you pay.</p>
         </details>
         <details>
+          <summary>Do these prices include international shipping?</summary>
+          <p>No. Prices on this page are in USD and include the Korean item plus our handling &amp; packing in Seoul. International shipping (K-Packet or EMS) is quoted separately by country from the <a href="#shipping-guide" style="text-decoration:underline">K-Packet guide</a>, and the exact postage for your parcel appears on your invoice before you pay.</p>
+        </details>
+        <details>
           <summary>Are customs duties included?</summary>
           <p>No. Any customs duties or import taxes charged on arrival are the buyer’s responsibility.</p>
         </details>
@@ -838,7 +849,7 @@
           <span>Item subtotal</span>
           <strong id="cartSubtotal">$0</strong>
         </div>
-        <p class="fineprint">Shipping isn’t included yet — we quote K-Packet or EMS for your country and add it to your invoice.</p>
+        <p class="fineprint">Item prices include Korea handling &amp; packing. Shipping isn’t included yet — we quote K-Packet or EMS for your country and add it to your invoice.</p>
         <button type="button" class="btn btn-primary btn-block btn-lg" id="toDetailsBtn" style="margin-top:16px">Continue to your details →</button>
       </div>
     </section>
