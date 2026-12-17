@@ -965,6 +965,7 @@
       brand: 'MISSHA',
       name: 'Cicadin Rescue Ato Mega Sun Cushion 25g × 3-Pack',
       price: 36,
+      unitLabel: '3-pack',
       img: 'assets/missha-cicadin-ato-sun-cushion-3pack.jpg',
       media: 'media-mint'
     },
@@ -1270,7 +1271,7 @@
       }
       var p = PRODUCTS[it.id];
       var up = unitPrice(it);
-      var line = it.qty + 'x ' + p.brand + ' ' + p.name + ' — $' + up + ' each';
+      var line = it.qty + 'x ' + p.brand + ' ' + p.name + ' — $' + up + (p.unitLabel ? ' per ' + p.unitLabel : ' each');
       if (p.bulkPrice && it.qty >= p.bulkMin) line += ' (2+ bundle price)';
       if (p.shade) line += ' [Shade: ' + (it.option || 'to be confirmed') + ']';
       return line;
